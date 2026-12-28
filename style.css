@@ -1,0 +1,113 @@
+body{
+    background-color: #0B1021;
+    color: #F6F7FF;
+    font-family: Arial;
+    padding: 20px;
+}
+
+header, main{
+    width: 90%;
+    margin: auto;
+}
+
+form{
+    background-color: #161E35;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttons{
+    display: grid;
+    gap: 20px;
+}
+
+label{
+    color: #DCE2F5;
+}
+
+input{
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 10px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    color: #FFFFFF;
+    background-color: #0D1428;
+}
+
+input::placeholder{
+    color: #929EBA;
+}
+
+button{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+button:hover{
+    opacity: 0.85;
+}
+
+.header button{
+    background-color: #7254E5;
+    color: #FFFFFF;
+}
+
+#allElements{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.card{
+    background-color: #161E35;
+    padding-bottom: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card h2, .card p{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card p{
+    display: flex;
+    justify-content: space-between;
+    color: #ADB9D5;
+}
+
+.card span{
+    color: #F6F7FF;
+}
+
+.card button{
+    width: 40%;
+    margin-left: 5%;
+}
+
+.card .edit{
+    background-color: #2C345E;
+    color: #C6CAFF;
+}
+
+.card .delete{
+    background-color: #40263D;
+    color: #FF9DA9;
+}
